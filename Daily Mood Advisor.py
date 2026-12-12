@@ -18,8 +18,8 @@ el = int(input("What's your energy level today? (out of 100): "))
 if el <= 20:
     print("Your energy is very low. You don't have enough energy for the day.")
 elif el > 20 and el <= 60:
-    print("Your energy is moderate. You have sufficient but not too much energy for the day.")
+    print("Your energy is moderate. You have a sufficient but not much amount of energy for the day.")
 elif el > 60 and el <= 70:
-    print("Your energy is good today. You have a well energy level for the day.")
+    print("Your energy is good today. You have a well amount of energy for the day.")
 elif el > 70:
-    print("Your energy is high today. You have a highly sufficient and well energy level for the day.")
+    print("Your energy is high today. You have a highly sufficient and well amount of energy for the day.")
