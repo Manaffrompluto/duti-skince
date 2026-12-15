@@ -27,7 +27,6 @@ while qtn and q < 10:
         n1 = n2 * a
     else:
         a = n1 ** n2
-    print(a)
     g = int(input(f"What's {n1} {c} {n2}?: "))
     if g == a:
         q += 1
