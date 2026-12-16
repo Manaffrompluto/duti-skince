@@ -56,7 +56,7 @@ while tt:
                 print("You literally spent 10 tries trying to type something easy. Genuinely, use some advanced voice chat to just use your voice, not your keyboard. I honestly wouldn't be shocked if you were not even close to a snail but a banana slug.")
                 break
     else:
-        print("Brother, what's your brain made up of? Rotten gum, not even normal gum? You didn't have to guess, you didn't have to think, you didn't need to have luck, just copy the word. If you can't even do that, then what can you do? Keep yourself unemployed? You at this point are probably a 0-watt powered brainless idiot or have the brain and instincts of a rock. I'd be surprised if you were even a human.")
+        print("Brother, what's your brain made up of? Rotten gum, not even normal gum? You didn't have to guess, you didn't have to think, you didn't need to have luck, just copy the word. If you can't even do that, then what can you do? Nothing? You at this point are probably a 0-watt powered brainless idiot or have the brain and instincts of a rock. I'd be surprised if you were even a human.")
         a += 1
         if a == 10:
             print("You literally spent 10 tries trying to type something easy. Genuinely, use some advanced voice chat to just use your voice, not your keyboard. I honestly wouldn't be shocked if you were not even close to a snail but a banana slug.")
