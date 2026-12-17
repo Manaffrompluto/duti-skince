@@ -16,10 +16,10 @@ while tt:
         if rs <= 1:
             print("Yo, I'm not a dumbass. Don't think you can get away with copy-pasting, you absolute cheater. And if you're trying to cheat, that means you're slower by many, many miles than a snail travelling at 0.03 miles per hour.")
             break
-        elif rs > 1 and rs <= 4:
-            print("Wow. Ok, fast typing speed. Wow, cool. Very, very interesting.")
+        elif rs > 1 and rs <= 3.25:
+            print("Ok, fast typing speed. Wow, cool. Very, very interesting.")
             break
-        elif rs > 4 and rs <= 5:
+        elif rs > 3.25 and rs <= 5:
             print("Don't think you're a fast typer. You aren't even fast, you're so slow that you shit faster than you type.")
             a += 1
             if a == 10:
