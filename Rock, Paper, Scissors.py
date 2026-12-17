@@ -10,17 +10,17 @@ while p:
     if rig >= 1 and rig <= 2:
         if u == "rock":
             c = "paper"
-            print(f"{u} vs {c}. You lose.")
+            print("Rock vs paper. You lose.")
             c = r.choice(rps)
             rig = r.randint(1, 5)
         elif u == "paper":
             c = "scissors"
-            print(f"{u} vs {c}. You lose.")
+            print("Paper vs scissors.. You lose.")
             c = r.choice(rps)
             rig = r.randint(1, 5)
         else:
             c = "rock"
-            print(f"{u} vs {c}. You lose.")
+            print("Scissors vs rock. You lose.")
             c = r.choice(rps)
             rig = r.randint(1, 5)
     else:
@@ -29,25 +29,25 @@ while p:
             break
         elif u == "rock":
             if c == "paper":
-                print(f"{u} vs {c}. You lose.")
+                print("Rock vs paper. You lose.")
                 c = r.choice(rps)
                 rig = r.randint(1, 5)
             else:
-                print(f"{u} vs {c}. You win.")
+                print("Rock vs scissors. You win.")
                 break
         elif u == "paper":
             if c == "rock":
-                print(f"{u} vs {c}. You win.")
+                print("Paper vs rock. You win.")
                 break
             else:
-                print(f"{u} vs {c}. You lose.")
+                print(f"Paper vs scissors. You lose.")
                 c = r.choice(rps)
                 rig = r.randint(1, 5)
         elif u == "scissors":
             if c == "rock":
-                print(f"{u} vs {c}. You lose.")
+                print("Scissors vs rock. You lose.")
                 c = r.choice(rps)
                 rig = r.randint(1, 5)
             else:
-                print(f"{u} vs {c}. You win.")
+                print("Scissors vs paper. You win.")
                 break
