@@ -14,6 +14,6 @@ while True:
                 c = "tails"
             else:
                 c = "heads"
-            print("Wrong. If you can't guess this, then how did you know how to drink water?")
+            print("Wrong. If you can't guess this, then how did you learn to drink water?")
     else:
         print("Wrong. Is education banned in your country?")
