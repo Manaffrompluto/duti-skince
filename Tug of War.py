@@ -1,6 +1,6 @@
 import random as r
 wi = 0
-while True and wi < 4:
+while True:
     t = input("Pull the rope hard or steady?: ").lower()
     if t == "hard":
         if wi == 4:
