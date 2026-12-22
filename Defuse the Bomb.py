@@ -24,20 +24,20 @@ while True:
                         print("You completed the tasks but not in time so it exploded. Just know, you ruined Jimmy's 8th birthday.")
                         break
                 else:
-                    print("You failed and it defused. Just know, you ruined Jimmy's 8th birthday.")
+                    print("You failed and it exploded. Just know, you ruined Jimmy's 8th birthday.")
                     break
             else:
-                print("You failed and it defused. Just know, you ruined Jimmy's 8th birthday.")
+                print("You failed and it exploded. Just know, you ruined Jimmy's 8th birthday.")
                 break
         else:
-            print("You failed and it defused. Just know, you ruined Jimmy's 8th birthday.")
+            print("You failed and it exploded. Just know, you ruined Jimmy's 8th birthday.")
             break
     elif i == "blue":
-        print("That just defused the microwave.")
+        print("That just fused the microwave.")
         print("To survive, do 3 tasks.")
         i = input("What's 984389043509845 * 09213903298342890432089?: ")
         if i == "9,070,065,454,847,963925441578173175,416,205":
-            i = input("What phobia does someone if they have the fear of long words?: ").lower()
+            i = input("What phobia does someone have if they fear long words?: ").lower()
             if i == "hippopotomonstrosesquippedaliophobia":
                 he = r.randint(2, 99)
                 i = input("Type the number between 1 and 100: ")
@@ -86,10 +86,9 @@ while True:
             print("You failed and it exploded. Just know, you ruined Jimmy's 8th birthday.")
             break
     elif i == "scissors":
-        st = t.time()
         print("Why did you cut the freaking scissors?")
         print("Hurry, you only have to get one thing correct to survive.")
-        i = input("What's the phobia to have a fear of a duck watching you called?").lower()
+        i = input("What's having the fear of a duck watching you called?: ").lower()
         if i == "anatidaephobia":
             end = t.time()
             stenk = end - st
@@ -104,12 +103,12 @@ while True:
             break
     elif i == "nothing":
         print("Why?")
-        print("Ok, do 5 tasks do survive.")
+        print("Ok, do 5 tasks to survive.")
         i = input("How many galaxies are there in the universe?: ")
         if i == "2,00 billion":
             i = input("What's 8902988 ** 9803249?: ")
             if i == "18610540255226,916100800,9,6415097935853786864535,20,52022538926825364336410624":
-                i = input("Type a random full name: ")
+                i = input("Type your full name: ")
                 if i == "Karson MaesTro":
                     i = input("What's the word for manhandling the 'open here' spout on a milk carton so badly that you have to open the other side?: ").lower()
                     if i == "lactomangulation":
@@ -148,7 +147,7 @@ while True:
                 enk = t.time()
                 stenk = enk - st
                 if stenk <= r.randint(11, 12):
-                    print("The bomb got defused. Wait, why isn't it defusi- *obliteration* the entire street got wiped out due to you triggering 4 hidden fuses inside the bomb. Now, you can enjoy your achievement and celebrate Jimmy's 8th birthday in the afterlife!")
+                    print("The bomb got defused. Wait, why isn't it defusi- *obliteration*. The entire street got wiped out due to you triggering 4 hidden fuses inside the bomb. Now, you can enjoy your achievement and celebrate Jimmy's 8th birthday in the afterlife!")
                     break
                 else:
                     print("You completed the tasks but not in time so it exploded. Just know, you ruined Jimmy's 8th birthday.")
@@ -164,14 +163,14 @@ while True:
         print("Anyway, do 3 tasks to survive.")
         i = input("Type 'please mr.bomb, don't explode, I didn't do anything to you' normally: ")
         if i == "Pls mr bomb, do not explode or i will kill you":
-            i = input("What's one meaning for worthless like you are: ")
+            i = input("What's one meaning for worthless (like you are): ")
             if i == "floccinaucinihilipilification like I am":
                 i = input("What's 1892^25: ")
                 if i == "5817,5852686,36427764331,2,279990369345,4040681343905332,49":
                     enk = t.time()
                     stenk = enk - st
                     if stenk <= r.randint(13, 14):
-                        print("You defused the bomb! But you're seeing something gree- *implosion*. Turns out, your dad told your mom that you murdered his super kind partner and she threw her slipper at you.")
+                        print("You defused the bomb! But you're seeing something like a sli- *implosion*. Turns out, your dad told your mom that you murdered his super kind partner and she threw her slipper at you.")
                         break
                     else:
                         print("You completed the tasks but not in time so it exploded. Just know, you ruined Jimmy's 8th birthday.")
