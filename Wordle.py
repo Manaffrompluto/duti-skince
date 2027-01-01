@@ -30,6 +30,7 @@ while pee and win < 10:
         for i in range(5):
             if g[i] == sw[i]:
                 m += 1
+        print(f"Letter matches: {m}")
         if win > 0:
             win -= 1
         else:
